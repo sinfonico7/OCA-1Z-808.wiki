@@ -25,17 +25,3 @@ El examen contempla diferentes formas de preguntas:
 * Declaración de variables de varargs.
 
 
-### Preguntas de tipo 1-- 
-Preguntas fáciles pero muy confusas en sus opciones de respuestas.
-> `Given:
-> class JavaCertQType1 {
-> public static void main(String... cmd) {
-> main("private", cmd);
-> }
-> private static void main(String type, String[] args) {
-> System.out.println(args[0] + args[1]);
-> }
-> }
-> What is the output when class JavaCertQType1 is executed using
-> the following command (choose 1 option):
-> java JavaCertQType1 1 11 EJava Guru`
