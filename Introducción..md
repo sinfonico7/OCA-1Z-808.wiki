@@ -2,7 +2,7 @@
 
 A lo largo del examen ORACLE propone a los candidatos una lista de "suposiciones" que ayudaran a contextualizar mejor las preguntas y no caer en errores por asumir algo que no aplica en una pregunta, por ejemplo, asumir que un código no compila por que no existe un import que mencione de forma explicita el uso de una clase que se utiliza en la pregunta. 
 
-Aclarar que estos apuntes son fueron obtenidos 
+Aclarar que estos apuntes son fueron obtenidos del libro 
     
 1. Paquetes e imports no declarados-- si el código no contiene los paquetes o imports necesarios y la pregunta no se refiere de forma explicita a código completo referente a ello, se asumirá que todo el código contenido en la pregunta pertenece al mismo paquete y las sentencias de imports están resueltas.
 
