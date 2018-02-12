@@ -16,7 +16,7 @@ _el archivo Persona.class es ilegible para un humano._
 
 Los Componentes son una parte esencial a la hora de crear una clase, el orden es un factor muy importante y es por eso que continuación se detalla en el siguiente esquema el orden de estos componentes para una correcta compilación:
 
-    `1-  packages <-- definición de ubicación de fichero (Orden estricto)
+     1-  packages <-- definición de ubicación de fichero (Orden estricto)
      2-  imports  <-- declaración de clases a usar en nuestro código (Orden estricto)
      2.a Comments <-- comentarios buena practica es comentar tu código!
      3-  class{    <-- Sección declarativa de la clase`
@@ -30,3 +30,47 @@ Los Componentes son una parte esencial a la hora de crear una clase, el orden es
           9-   Enum            <-- Componente de la cual se obtienen valores finales, no entra en examen.
           
           }
+
+1.- __Package:__
+Todas las clases deben pertenecer a un paquete, si no son declarados de forma explicita estos paquetes java no podrá encontrar la ubicación de las clases, es el primer statement usado para comenzar a describir nuestra clase y JAVA reconoce esta sección con la palabra reservada __package__
+
+    package personas; <-- es muy estricta la posición, siempre! debe ser la primera linea.
+    class Persona{}
+
+Señalar ademas que una clase puede declarar solo un _package_ por archivo, lo siguiente no compilaría:
+   
+    package com.examen.cert;
+    package com.examen.personas;
+    class Persona{}  
+  
+2.- __Imports:__
+Muchas veces necesitamos obtener otras clases por distintos motivos la sección __import__ nos permite declarar en que _package_ se encuentra la clase que necesitamos, por ejemplo es muy habitual usar la clase __String__, la cual nos permite almacenar cadenas de caracteres dentro de una variable, para hacer uso de ella debemos hacer una __importación__ de la clase, la cual se encuentra en __java.lang.String__  
+
+_para importar múltiples clases dentro de un mismo paquete, usar (*) "wildcats"_
+
+![](https://image.ibb.co/cy48gS/Captura_de_pantalla_de_2018_02_11_13_41_30.png) 
+
+_en la imagen anterior se aprecia como el IDE nos sugiere eliminar el __import__ puesto que si bien es necesario importar dicha clase para su uso, en especifico __java.lang__ es una excepción a la regla, ya que se usa tanto, que tácitamente viene en cada clase que creamos._
+
+3.- __Comments:__
+Los comentarios sin duda son una parte importante del código y nos permiten dejar instrucciones o explicaciones en nuestro desarrollo, para este cometido JAVA nos permite usar dos formas de hacerlo:
+
+    Multilinea:
+        /* Esto es un comentario
+            De tipo multi-linea los cuales pueden ir antes o después de clases, métodos, packages, imports. 
+        */
+    Lineas finales:
+        String nombre_empleado; // comentario usado para los finales de linea o al comienzo si queremos 
+        deshabilitar código que no queremos ejecutar.
+
+Un ejemplo de un extracto de multicodigo entre un operador de relación y un operador de asignación:
+
+    String name = /* Harry */ "Paul";
+    System.out.println(name);  <-- El código compila y además nos imprime Paul
+    --------------------------
+    
+    String name = "Shre /* ya  <--No compila, el valor de asignación no se ha completado en la misma linea
+    */ Paul";
+    System.out.println(name);
+
+ 
